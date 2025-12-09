@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <link rel="stylesheet" href="index.css" />
+      <script
+			defer
+			src="index.js"
+		></script>
+   </head>
+   <body>
+      <header>
+         <h1>Tableau TVA</h1>
+         <ul>
+            <li>
+               <button class='btn-black btn-ajouter'>Ajouter une ligne</button>
+            </li>
+            <li>
+               <button class='btn-yellow btn-supprimer-ligne'>Supprimer la ligne</button>
+            </li>
+            <li>
+               <button class='btn-red btn-effacer-ligne'>Effacer les champs</button>
+            </li>
+         </ul>
+      </header>
+      <main>
+         <div class='popup popup-ajouter hidden'>La ligne est bien ajoutée!</div>
+         <div class='popup popup-supprimer hidden'>La ligne est bien supprimée!</div>
+         <div class='popup popup-effacer hidden'>Les champs des lignes du tableau sont bien vides!</div>
+         <div class='popup popup-effacer-1 hidden'>Les champs de la ligne sont bien vides!</div>
+         <div class='popup popup-supprimer-1 hidden'>La ligne a été supprimée!</div>
+         <div>
+            <div class="title">
+               <h2>Libellé</h2>
+               <h2>Prix HT</h2>
+               <h2 class="tva">TVA</h2>
+               <h2>Prix TTC</h2>
+               <div>
+                  <span>Calculer</span>
+                  <span>Effacer</span>
+                  <span>Supprimer</span>
+               </div>
+            </div>
+            <hr class='hr-black hr'/>
+            <ul class='ul-list'>
+               <li class="list line">
+                  <label class="border-list"><input placeholder="libellé"></input></label>
+                  <label class="border-list"><input type="number" class='prixht' placeholder="prix HT"></input></label>
+                  <select class="border-list tva">
+                     <option>20%</option>
+                     <option>5.5%</option>
+                  </select>
+                  <label class="border-list"><input type="number" class='prixttc' placeholder="prix TTC"></input></label>
+                  <div class="list-button-container">
+                     <button class='btn-green btn-calculer'>Calculer</button>
+                     <button class='btn-yellow btn-effacer'>Effacer</button>
+                     <button class='btn-red btn-supprimer'>Supprimer</button>
+                  </div>
+               </li>
+            
+            </ul>
+            <hr />
+            <div class='list'>
+               <div></div>
+               <div></div>
+               <div class='total'>TOTAL:</div>
+               <label class='border-list'><input type="number" class='totalttc' placeholder="Prix total TTC"></input></label>
+               <div></div>
+            </div>
+         </div>
+         <div class='container-json'>
+            <button class='btn-save-json'>Sauvegarder Json</button>
+            <input type="file" accept=".json" class='btn-load-json'></input>
+         </div>
+         <div class='container-local'>
+            <button class='btn-save-local'>Sauvegarder local</button>
+            <button class='btn-load-local'>Charger local</button>
+         </div>
+      </main>
+   </body>
+</html>
